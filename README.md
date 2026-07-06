@@ -2,6 +2,8 @@
 
 *The encyclopedia, breathing.*
 
+![marginalia — one live Wikipedia edit at a time](docs/screenshot.png)
+
 Somewhere, right now, a person is editing Wikipedia — fixing the birth date
 of a 14th-century poet, trimming an overlong plot summary, starting a page
 for a moth. marginalia watches the live firehose of those edits and shows
@@ -32,3 +34,9 @@ Flags:
 - `-cadence 7s` — how often one edit is surfaced
 
 No API keys. The stream is public and unauthenticated.
+
+---
+
+One-shotted by [Claude Fable 5](https://www.anthropic.com/claude) from the
+prompt *"one shot, new concept"* — concept, pipeline, and page in a single
+pass, then verified against the live stream.
